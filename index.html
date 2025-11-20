@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Links</title>
+    <link rel="icon" href="icone.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="background-animation"></div>
+
+    <div class="container">
+        <!-- Profile Section -->
+        <header class="profile">
+            <div class="avatar">
+                <img src="icone.png" alt="Avatar">
+            </div>
+            <h1 class="username">@usuario_criativo</h1>
+            <p class="bio">Compartilhando meus links favoritos 🚀</p>
+        </header>
+
+        <!-- Links Container -->
+        <div id="links-container" class="links-list">
+            <!-- Links will be injected here by JS -->
+        </div>
+
+        <!-- Admin / Add Link Section -->
+        <div class="admin-panel">
+            <button id="toggle-admin-btn" class="admin-toggle">
+                <i class="fas fa-plus"></i> Adicionar Link
+            </button>
+
+            <div id="admin-form" class="admin-form hidden">
+                <h3>Novo Link</h3>
+                <input type="text" id="link-title" placeholder="Título do Link (ex: Meu Portfolio)">
+                <input type="url" id="link-url" placeholder="URL (ex: https://site.com)">
+                <div class="form-actions">
+                    <button id="cancel-btn" class="btn-secondary">Cancelar</button>
+                    <button id="add-btn" class="btn-primary">Salvar Link</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
